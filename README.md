@@ -110,3 +110,97 @@ Here’s a visual representation of how blockchain, miners, and smart contracts 
 - Explore **DeFi protocols** and **dApps** development  
 
 ---
+
+
+# 🔗 Blockchain Fundamentals – Learning Notes  
+
+These are my summarized learnings from blockchain lessons and interactive demos (Patrick Collins & Anders Brownworth).  
+
+---
+
+## 🧩 Hash Functions  
+- A **hash** is a unique, fixed-length string that identifies data.  
+- Example: `"Patrick Collins"` → `7e5b5a1a6b80e2908b534dd5728a998173d502469c37121dd63fca283068077c`  
+- Properties:  
+  - Any size input → fixed-length output  
+  - Small changes in input → completely different hash  
+  - Used for verifying data integrity  
+- Ethereum uses **Keccak256**, a variant of SHA family.  
+
+---
+
+
+## 📦 Blocks & Mining  
+- A **block** = block number + nonce + data + previous block hash.  
+- Mining = finding a **nonce** that produces a hash matching certain criteria (e.g., starting with 0000).  
+- Even a tiny change in data invalidates the block and subsequent blocks.  
+- **Genesis Block** = first block in the chain.  
+
+---
+
+
+## 🛡️ Immutability  
+- Every block contains the hash of the previous block.  
+- Changing any block invalidates all following blocks → ensures immutability.  
+
+---
+
+
+## 🌍 Decentralization  
+- Blockchain is maintained by multiple peers (nodes).  
+- No single entity controls it → prevents tampering.  
+- Consensus rule: **majority hash wins**.  
+- Nodes that disagree form a **fork**.  
+
+---
+
+
+## 💰 Transactions on Blockchain  
+- Data inside blocks can represent **transactions**.  
+- Multiple transactions are hashed together in one block.  
+- Editing any transaction invalidates the chain.  
+
+---
+
+## 🔑 Public & Private Keys  
+- **Private Key** = randomly generated secret, used to sign transactions (must be kept safe).  
+- **Public Key** = generated from the private key using Elliptic Curve Digital Signature Algorithm (ECDSA).  
+- Public key is shared; private key is secret.  
+
+---
+
+## ✍️ Signing Transactions  
+- A transaction is digitally signed with the **private key**.  
+- The signature is verified against the **public key**.  
+- Ensures authenticity and prevents tampering.  
+- **Important:** Never share private keys. Anyone with it can sign transactions on your behalf.  
+
+---
+
+## 🔐 Importance of Private Key Security  
+- In MetaMask: `Account Details > Show Private Key` (protected by password).  
+- Whoever holds your private key controls your wallet.  
+- Always store private keys securely.  
+
+---
+
+![Blockchain Diagram](./assets/how-do-blockchains-work1.png)  
+![Blockchain Diagram](./assets/how-do-blockchains-work2.png)  
+![Blockchain Diagram](./assets/how-do-blockchains-work3.png)  
+![Blockchain Diagram](./assets/how-do-blockchains-work4.png)  
+![Blockchain Diagram](./assets/how-do-blockchains-work5.png)  
+
+
+![Blockchain Diagram](./assets/signing-transactions1.png)  
+![Blockchain Diagram](./assets/signing-transactions2.png) 
+![Blockchain Diagram](./assets/signing-transactions3.png) 
+
+
+## ✅ Wrap-Up  
+- **Hashes** → foundation of blockchain.  
+- **Blocks + Nonce** → ensure immutability & security.  
+- **Decentralization** → prevents single-point manipulation.  
+- **Transactions** → grouped in blocks, verified with cryptography.  
+- **Keys & Signatures** → enable secure ownership and transfer.  
+
+---
