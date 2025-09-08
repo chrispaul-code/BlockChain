@@ -70,3 +70,33 @@ contract Animals {
     }
 }
 
+
+# Solidity Learning Notes  
+
+This repository contains notes and examples while learning Solidity. The topics covered here summarize key concepts around data storage, mappings, and contract deployment to a testnet.  
+
+---
+
+## 📦 Data Locations in Solidity  
+
+Solidity stores variables in different locations depending on how they are declared:  
+
+### 1. **Calldata**  
+- Temporary, **read-only** storage.  
+- Used for function input parameters.  
+- Cheaper than memory, but cannot be modified.  
+- Example:  
+  ```solidity
+  function addPerson(string calldata _name, uint256 _favoriteNumber) public {
+      // _name cannot be modified here
+  }
+
+function addPerson(string memory _name, uint256 _favoriteNumber) public {
+    listOfPeople.push(Person(_favoriteNumber, _name));
+}
+
+mapping (string => uint256) public nameToFavoriteNumber;
+
+function addPerson(string memory _name, uint256 _favoriteNumber) public {
+    nameToFavoriteNumber[_name] = _favoriteNumber;
+}
